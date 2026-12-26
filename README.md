@@ -1,5 +1,8 @@
 # Problema dos Filósofos — C++ (com menu interativo e limite de rodadas)
 
+> [!IMPORTANT]
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 Este projeto implementa o clássico **Problema dos Filósofos** da computação concorrente, usando diferentes técnicas de sincronização em C++20. O objetivo é demonstrar abordagens modernas para evitar *deadlock* e *starvation*.
 
 ## Funcionalidades
